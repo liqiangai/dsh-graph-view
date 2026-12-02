@@ -123,6 +123,9 @@ window.__ModuleLoader__.load({
       'setup.apply': '应用',
       'setup.useWorkspace': '使用工作区',
       'setup.workspaceUnavailable': '当前会话没有工作区目录',
+      'setup.browse': '浏览…',
+      'setup.browseTitle': '选择 Obsidian 仓库目录',
+      'setup.pickerUnavailable': '当前环境不支持目录选择，请手动输入路径',
       'setup.vaults': '已注册的 Obsidian 仓库',
       'setup.vaultsEmpty': '没有找到已注册的 Obsidian 仓库（%APPDATA%\\obsidian\\obsidian.json）。',
       'setup.busy': '保存中…',
@@ -143,6 +146,7 @@ window.__ModuleLoader__.load({
       'preview.links': '本笔记中的链接',
       'error.retry': '重试',
       'error.noRoot': '请先选择仓库根目录。',
+      'error.pickFailed': '目录选择失败',
     }
 
     const EN = {
@@ -181,6 +185,9 @@ window.__ModuleLoader__.load({
       'setup.apply': 'Apply',
       'setup.useWorkspace': 'Use workspace',
       'setup.workspaceUnavailable': 'The current session has no workspace folder',
+      'setup.browse': 'Browse…',
+      'setup.browseTitle': 'Choose a vault folder',
+      'setup.pickerUnavailable': 'Directory picker unavailable here; type the path instead',
       'setup.vaults': 'Registered Obsidian vaults',
       'setup.vaultsEmpty': 'No registered Obsidian vault found (%APPDATA%\\obsidian\\obsidian.json).',
       'setup.busy': 'Saving…',
@@ -201,6 +208,7 @@ window.__ModuleLoader__.load({
       'preview.links': 'Links in this note',
       'error.retry': 'Retry',
       'error.noRoot': 'Choose a vault root first.',
+      'error.pickFailed': 'Directory selection failed',
     }
 
     let boundTranslate = null
@@ -343,6 +351,30 @@ window.__ModuleLoader__.load({
         showOrphans: settings?.showOrphans !== false,
         showArrows: settings?.showArrows === true,
         showAttachments: settings?.showAttachments === true,
+      }
+    }
+
+    /**
+     * Resolve the optional DSH client `uiWorkspace` service (native directory picker).
+     * It is deliberately NOT a hard cordis inject: a missing service would keep the whole
+     * tab from mounting, and some environments have no directory picker at all. A null
+     * return disables the Browse button while manual paths and `/vaults` keep working.
+     */
+    function resolvePickDirectory(ctx) {
+      let service = null
+      try {
+        if (ctx !== null && ctx !== undefined && typeof ctx.get === 'function') service = ctx.get('uiWorkspace')
+      } catch {
+        service = null
+      }
+      const pick = service !== null && service !== undefined ? service.pickDirectory : undefined
+      if (typeof pick !== 'function') return null
+      return () => {
+        try {
+          return Promise.resolve(pick.call(service))
+        } catch (failure) {
+          return Promise.reject(failure)
+        }
       }
     }
 
@@ -1107,7 +1139,7 @@ window.__ModuleLoader__.load({
       ))
     }
 
-    function RootBar({ root, draft, vaults, open, busy, workspace, workspaceAvailable, onToggle, onDraft, onApply, onUseWorkspace, onPick }) {
+    function RootBar({ root, draft, vaults, open, busy, workspace, workspaceAvailable, pickerAvailable, onToggle, onDraft, onApply, onUseWorkspace, onBrowse, onPick }) {
       return h('div', { className: 'dsh-gv-rootbar' },
         h('button', {
           type: 'button',
@@ -1121,18 +1153,26 @@ window.__ModuleLoader__.load({
         open === true
           ? h('div', { className: 'dsh-gv-root-form' },
             h('label', { className: 'dsh-gv-root-label', htmlFor: 'dsh-gv-root-input' }, t('setup.rootLabel')),
-            h('input', {
-              id: 'dsh-gv-root-input',
-              className: 'dsh-gv-root-input',
-              type: 'text',
-              value: draft,
-              spellCheck: false,
-              placeholder: t('setup.placeholder'),
-              onChange: (event) => onDraft(String(event?.target?.value ?? '')),
-              onKeyDown: (event) => {
-                if (event?.key === 'Enter' && typeof onApply === 'function') onApply()
-              },
-            }),
+            h('div', { className: 'dsh-gv-root-row' },
+              h('input', {
+                id: 'dsh-gv-root-input',
+                className: 'dsh-gv-root-input',
+                type: 'text',
+                value: draft,
+                spellCheck: false,
+                placeholder: t('setup.placeholder'),
+                onChange: (event) => onDraft(String(event?.target?.value ?? '')),
+                onKeyDown: (event) => {
+                  if (event?.key === 'Enter' && typeof onApply === 'function') onApply()
+                },
+              }),
+              h('button', {
+                type: 'button',
+                className: 'dsh-gv-btn dsh-gv-browse',
+                disabled: busy === true || pickerAvailable !== true,
+                title: pickerAvailable === true ? t('setup.browseTitle') : t('setup.pickerUnavailable'),
+                onClick: onBrowse,
+              }, t('setup.browse'))),
             h('div', { className: 'dsh-gv-root-actions' },
               h('button', { type: 'button', className: 'dsh-gv-btn dsh-gv-apply', disabled: busy === true, onClick: onApply }, busy === true ? t('setup.busy') : t('setup.apply')),
               h('button', {
@@ -1638,6 +1678,9 @@ window.__ModuleLoader__.load({
       const sessionProps = props !== null && typeof props === 'object' ? props : {}
       const sessionId = typeof sessionProps.sessionId === 'string' ? sessionProps.sessionId : ''
       const useSessions = sessionProps.useSessions
+      // Optional native directory picker, bound by `apply` from the `uiWorkspace` client
+      // service; null when the environment has none.
+      const pickDirectory = typeof sessionProps.pickDirectory === 'function' ? sessionProps.pickDirectory : null
       // Standard slot props (`sidebar.right.pane.tab` is session-scoped): the workspace
       // button must target the current session cwd, never the Host process cwd.
       let sessionWorkspace = ''
@@ -1853,6 +1896,21 @@ window.__ModuleLoader__.load({
       const applyRoot = () => {
         void saveRoot(rootDraft)
       }
+      /** Browse… → native picker → same save/rescan path as a typed path. */
+      const browseRoot = async () => {
+        if (pickDirectory === null) return
+        setError('')
+        try {
+          const picked = await pickDirectory()
+          if (typeof picked !== 'string') return
+          const value = picked.trim()
+          if (value === '') return
+          setRootDraft(value)
+          await saveRoot(value)
+        } catch (failure) {
+          setError(`${t('error.pickFailed')}: ${messageOf(failure)}`)
+        }
+      }
       const useWorkspace = () => {
         if (!workspaceAvailable) return
         setRootDraft(sessionWorkspace)
@@ -1889,10 +1947,12 @@ window.__ModuleLoader__.load({
         busy,
         workspace: sessionWorkspace,
         workspaceAvailable,
+        pickerAvailable: pickDirectory !== null,
         onToggle: () => setRootOpen((open) => !open),
         onDraft: setRootDraft,
         onApply: applyRoot,
         onUseWorkspace: useWorkspace,
+        onBrowse: browseRoot,
         onPick: pickVault,
       }),
       h(Toolbar, {
@@ -1983,6 +2043,9 @@ window.__ModuleLoader__.load({
 .dsh-gv-root-form{display:flex;flex-direction:column;gap:4px}
 .dsh-gv-root-label{color:var(--dsw-alias-label-secondary);font-size:11px}
 .dsh-gv-root-input{width:100%;box-sizing:border-box;background:var(--dsw-alias-bg-layer-2);color:var(--dsw-alias-label-primary);border:1px solid var(--dsw-alias-border-l2);border-radius:6px;padding:4px 6px;font:inherit}
+.dsh-gv-root-row{display:flex;align-items:center;gap:6px}
+.dsh-gv-root-row .dsh-gv-root-input{flex:1 1 auto;min-width:0;width:auto}
+.dsh-gv-browse{flex:none;white-space:nowrap}
 .dsh-gv-root-actions{display:flex;gap:6px}
 .dsh-gv-btn{background:var(--dsw-alias-bg-layer-2);color:var(--dsw-alias-label-primary);border:1px solid var(--dsw-alias-border-l2);border-radius:6px;padding:3px 8px;font:inherit;cursor:pointer}
 .dsh-gv-btn:disabled{opacity:.5;cursor:default}
@@ -2097,7 +2160,7 @@ window.__ModuleLoader__.load({
         name: 'sidebar.right.pane.tab',
         key: TYPE_ID,
         locale: NS,
-      }, (props) => h(Guard, null, h(GraphPanel, props)))), 'dsh-graph-view: tab body')
+      }, (props) => h(Guard, null, h(GraphPanel, { ...(props !== null && typeof props === 'object' ? props : {}), pickDirectory: resolvePickDirectory(ctx) })))), 'dsh-graph-view: tab body')
 
       ctx.effect(() => ctx.slots.inject('sidebar.right.pane.tab.title', () => ctx.slots.register({
         name: 'sidebar.right.pane.tab.title',
@@ -2152,6 +2215,7 @@ window.__ModuleLoader__.load({
         ghostNodeId,
         isAttachmentTarget,
         withoutAttachments,
+        resolvePickDirectory,
         removeOrphans,
         filterByTag,
         localWeight,

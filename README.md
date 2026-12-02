@@ -24,7 +24,7 @@
 - **局部图谱**：以选中笔记为根，出链 + 入链都走，深度默认 1；只保留相邻层之间的连线（层内互链不保留，对齐 `localInterlinks:false`）；根权重 30、逐层递减。
 - **详情面板**：标题、相对路径、目录、标签 chips（点击即按该标签过滤）、出链 / 入链（点击跳转选中）、打开预览。
 - **笔记预览**：双击节点或点「打开预览」，面板内显示笔记正文与其中的链接 chips。
-- **仓库根路径**：输入绝对路径、「使用工作区」（**当前会话的 cwd**，来自槽位的标准 `sessionId` / `useSessions` 属性；取不到会话目录时按钮禁用并提示）或从 Obsidian 已注册仓库下拉选择；保存到插件设置后自动重扫。`/info.defaultRoot`（Host 进程 cwd）只作为输入框的回退展示。
+- **仓库根路径**：输入绝对路径、「浏览…」（调用 DSH 的 `uiWorkspace.pickDirectory()` 原生目录选择器，选中后直接保存并重扫；Web-only 等无选择器环境按钮禁用）、「使用工作区」（**当前会话的 cwd**，来自槽位的标准 `sessionId` / `useSessions` 属性；取不到会话目录时按钮禁用并提示）或从 Obsidian 已注册仓库下拉选择；保存到插件设置后自动重扫。`/info.defaultRoot`（Host 进程 cwd）只作为输入框的回退展示。
 - **i18n**：中 / 英两套字典逐键对称。
 
 ## 安装
@@ -46,7 +46,7 @@ plugin_manager  action: install_bundle  target: <克隆目录的绝对路径>
 ## 使用
 
 1. 右侧栏引导页 → 「关系图谱」。
-2. 首次使用点顶部仓库路径栏，填入 Obsidian 仓库的绝对路径（例如 `D:\阿里云盘同步盘\my_vault`），或从「已注册的 Obsidian 仓库」里选一个，或点「使用工作区」用**当前会话目录**（会话没有 cwd 时该按钮为禁用状态，悬停有说明）。
+2. 首次使用点顶部仓库路径栏，填入 Obsidian 仓库的绝对路径（例如 `D:\阿里云盘同步盘\my_vault`），或点「浏览…」用系统目录选择器挑一个目录（选中即保存并重扫），或从「已注册的 Obsidian 仓库」里选一个，或点「使用工作区」用**当前会话目录**（会话没有 cwd 时该按钮为禁用状态，悬停有说明）。
 3. 图里每个点是一篇 `.md`：拖节点可固定/释放，拖空白平移，滚轮缩放；单击看详情，双击打开预览。
 4. 工具栏：搜索框过滤并高亮；「全局 / 局部」切换，局部模式可选深度 1/2；「未解析」显示不存在的链接目标，「孤立」显示零链接笔记；「附件」默认关闭（对齐 Obsidian `showAttachments:false`），关闭时 `![[…]]` 嵌入与图片/音频等附件目标不进入图谱，统计栏显示「附件 N 已隐藏」，勾选后恢复；「箭头」显示连线方向；标签下拉按标签过滤；「重新扫描」忽略缓存重扫。
 5. 详情面板里点出链/入链跳到对应笔记，点标签 chips 直接过滤，点「打开预览」读正文。
@@ -82,10 +82,15 @@ plugin_manager  action: install_bundle  target: <克隆目录的绝对路径>
 | Host | `index.js` + `lib/*`：`webServer` 上的同源图谱接口（`/plugins/dsh-graph-view/*`），只读扫描 |
 | Client | `client.js`：`ctx.sidebarRightTabs.register({ id, kind, title, guide, keepMounted })` 注册标签类型；`sidebar.right.pane.tab` / `sidebar.right.pane.tab.title` 键控槽位挂载面板与标签标题；`ctx.locale` 注册中英字典 |
 
+## 变更
+
+- **0.1.1**：仓库路径新增「浏览…」按钮，调用 DSH Desktop 的目录选择服务（uiWorkspace.pickDirectory）挑任意 Obsidian 仓库；选择器不可用时按钮置灰、仍可手输或从已注册仓库下拉选择。目录选择服务为**可选获取**，不影响插件标签挂载。
+
 ## 已知限制（v1 未做）
 
 - 不解析 `.canvas` 画布文件，不画 3D 图谱，不做图片缩略图、插件图谱、拖拽建链接。
 - 只扫描 `.md`：附件（图片/PDF/音频等）**默认不显示**（`showAttachments:false`，对齐 Obsidian 默认）。关闭时 `![[image.png]]` 之类的嵌入既不产生连线也不产生幽灵节点，非 `.md` 的未解析目标同样隐藏，统计栏提示隐藏数量；打开工具栏「附件」后它们以灰色虚线幽灵节点出现。v1 也没有标签节点（`showTags`），不渲染真实的附件文件节点。
+- 「浏览…」按钮依赖 DSH 客户端的 `uiWorkspace.pickDirectory()`（Desktop 原生目录对话框；服务或环境不支持时按钮禁用，手输路径与已注册仓库下拉仍可用）。该服务用可选方式获取，不进入硬 `inject`，缺失时不会影响标签挂载。
 - CRLF 换行的 Markdown 在扫描前统一规范为 LF 解析（frontmatter `tags`、正文 `#tag`、`[[链接]]` 都按 LF 处理），但 `/note` 预览返回原文换行。
 - 不支持 Obsidian 的颜色组合查询（`tag:` / `path:` / `file:`），颜色只按一级目录分组。
 - 局部图谱用「全局 ↔ 局部」切换代替 Obsidian 的独立 `local graph` 视图。
@@ -105,7 +110,7 @@ node scripts/test-client.mjs   # 最小 React + Canvas 桩：注册、渲染、�
 node scripts/verify.mjs        # 依次跑上面三个并汇总计数，任一失败退出码非 0
 ```
 
-`test-client.mjs` 的 canvas 桩会断言位图尺寸 = CSS 尺寸 × `devicePixelRatio`、容器 resize 后重设、DPR=2 时中心绘制仍落在位图内，并覆盖附件开关、开关防抖持久化（只 PATCH 变化字段 / 快速连点合并 / 失败静默 / 初始化按服务端）与会话 cwd；`test-host.mjs` 覆盖 CRLF frontmatter、POST 的 Origin/DSH Desktop 转发判定、`/settings` 字段级校验（非法 400、未知字段忽略）与 `showAttachments` 默认值。
+`test-client.mjs` 的 canvas 桩会断言位图尺寸 = CSS 尺寸 × `devicePixelRatio`、容器 resize 后重设、DPR=2 时中心绘制仍落在位图内，并覆盖附件开关、开关防抖持久化（只 PATCH 变化字段 / 快速连点合并 / 失败静默 / 初始化按服务端）、会话 cwd 与「浏览…」目录选择（调用/取消/抛错/服务缺失禁用/与下拉和「使用工作区」并存）；`test-host.mjs` 覆盖 CRLF frontmatter、POST 的 Origin/DSH Desktop 转发判定、`/settings` 字段级校验（非法 400、未知字段忽略）与 `showAttachments` 默认值。
 
 测试使用系统临时目录里的 fixture，不依赖本机 Obsidian 仓库路径。
 

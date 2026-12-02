@@ -1,6 +1,6 @@
 {
   "name": "dsh-graph-view",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "An Obsidian-style vault graph in the DSH Web right sidebar: scan a folder of Markdown notes, draw the [[wikilink]] graph, filter by tag, inspect links and preview notes.",
   "icon": "./icon.svg",

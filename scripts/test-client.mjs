@@ -416,7 +416,26 @@ export async function main({ quiet = false } = {}) {
   const types = []
   const slots = []
   const dictionaries = {}
+  // Optional `uiWorkspace` client service: the panel must resolve it without a hard
+  // cordis inject, so the harness exposes it through `ctx.get()` and can remove it.
+  let picker = {
+    mode: 'path',
+    value: '/picked-vault',
+    calls: 0,
+  }
   const ctx = {
+    get: (name) => {
+      if (name !== 'uiWorkspace') return undefined
+      if (picker === null) return undefined
+      return {
+        pickDirectory: async () => {
+          picker.calls += 1
+          if (picker.mode === 'throw') throw new Error('picker exploded')
+          if (picker.mode === 'null') return null
+          return picker.value
+        },
+      }
+    },
     locale: {
       register: (ns, locale, dict) => {
         dictionaries[locale] = dict
@@ -445,6 +464,14 @@ export async function main({ quiet = false } = {}) {
   check('title registered on the keyed slot', slots.some((slot) => slot.name === 'sidebar.right.pane.tab.title' && slot.key === 'dsh-graph-view'))
   check('zh and en dictionaries are symmetric', JSON.stringify(Object.keys(dictionaries.zh ?? {}).sort()) === JSON.stringify(Object.keys(dictionaries.en ?? {}).sort()), String(Object.keys(dictionaries.zh ?? {}).length))
   check('dictionaries are not empty', Object.keys(dictionaries.zh ?? {}).length > 30 && dictionaries.en['tab.title'] === 'Vault graph')
+  check('optional services stay out of the hard inject list', JSON.stringify(client.inject) === JSON.stringify(['slots', 'locale', 'sidebarRightTabs']), JSON.stringify(client.inject))
+  check('picker resolution tolerates a context without get', T.resolvePickDirectory(undefined) === null && T.resolvePickDirectory({}) === null && T.resolvePickDirectory(null) === null)
+  check('picker resolution tolerates a throwing get', T.resolvePickDirectory({ get: () => { throw new Error('no services') } }) === null)
+  check('picker resolution needs a callable pickDirectory', T.resolvePickDirectory({ get: () => ({}) }) === null && T.resolvePickDirectory({ get: () => ({ pickDirectory: 'nope' }) }) === null)
+  check('picker resolution binds a working pickDirectory', (() => {
+    const bound = T.resolvePickDirectory({ get: () => ({ pickDirectory: () => '/vault' }) })
+    return typeof bound === 'function'
+  })())
 
   /* ------------------------------------------------------------------ */
   /* Render the panel                                                    */
@@ -733,6 +760,84 @@ export async function main({ quiet = false } = {}) {
   byClass(tree, 'dsh-gv-apply')[0].props.onClick()
   tree = await paint()
   check('restoring the vault clears the error', byClass(tree, 'dsh-gv-error').length === 0 && nodeCountOf(tree) === 11, String(nodeCountOf(tree)))
+
+  /* ------------------------------------------------------------------ */
+  /* task-6: Browse… resolves the optional uiWorkspace directory picker  */
+  /* ------------------------------------------------------------------ */
+  const openRootForm = async () => {
+    byClass(tree, 'dsh-gv-root-toggle')[0].props.onClick()
+    tree = await paint()
+  }
+  const clickBrowse = async () => {
+    const button = byClass(tree, 'dsh-gv-browse')[0]
+    button.props.onClick()
+    await wait(40)
+    tree = await paint()
+  }
+  await openRootForm()
+  let browse = byClass(tree, 'dsh-gv-browse')[0]
+  check('browse button renders and is enabled with a picker', browse !== undefined && browse.props.disabled !== true && browse.props.title === '选择 Obsidian 仓库目录', JSON.stringify({ disabled: browse?.props?.disabled, title: browse?.props?.title }))
+  check('browse button sits beside the path input', byClass(tree, 'dsh-gv-root-row').length === 1 && byClass(tree, 'dsh-gv-root-row')[0].children.length === 2, String(byClass(tree, 'dsh-gv-root-row')[0]?.children?.length))
+
+  picker.calls = 0
+  const rootPostsBeforeBrowse = rootPosts().length
+  await clickBrowse()
+  check('browse invokes the picker once', picker.calls === 1, String(picker.calls))
+  check('browse saves the picked directory', rootPosts().length === rootPostsBeforeBrowse + 1 && rootPosts().slice(-1)[0]?.body?.vaultRoot === '/picked-vault', JSON.stringify(rootPosts().slice(-1)[0]?.body))
+  check('browse rescans the picked root', tree?.props?.['data-root'] === '/picked-vault' && calls.filter((call) => call.path.endsWith('/graph')).slice(-1)[0]?.query.root === '/picked-vault', `${tree?.props?.['data-root']}`)
+
+  picker.mode = 'null'
+  picker.calls = 0
+  await openRootForm()
+  const draftBeforeCancel = byClass(tree, 'dsh-gv-root-input')[0].props.value
+  const rootPostsBeforeCancel = rootPosts().length
+  await clickBrowse()
+  check('cancelling the picker changes nothing', picker.calls === 1 && rootPosts().length === rootPostsBeforeCancel && tree?.props?.['data-root'] === '/picked-vault', JSON.stringify({ calls: picker.calls, posts: rootPosts().length - rootPostsBeforeCancel, root: tree?.props?.['data-root'] }))
+  check('cancelling keeps the typed path and shows no error', byClass(tree, 'dsh-gv-root-input')[0].props.value === draftBeforeCancel && byClass(tree, 'dsh-gv-error').length === 0, JSON.stringify({ draft: byClass(tree, 'dsh-gv-root-input')[0].props.value, before: draftBeforeCancel }))
+
+  picker.mode = 'throw'
+  picker.calls = 0
+  const rootPostsBeforeThrow = rootPosts().length
+  await clickBrowse()
+  const pickError = byClass(tree, 'dsh-gv-error')[0]
+  check('a throwing picker surfaces a readable error', pickError !== undefined && labelOf(pickError).includes('目录选择失败') && labelOf(pickError).includes('picker exploded'), labelOf(pickError ?? { children: [] }))
+  check('a throwing picker changes neither root nor settings', rootPosts().length === rootPostsBeforeThrow && tree?.props?.['data-root'] === '/picked-vault', JSON.stringify({ posts: rootPosts().length - rootPostsBeforeThrow, root: tree?.props?.['data-root'] }))
+
+  picker = null
+  tree = await paint()
+  browse = byClass(tree, 'dsh-gv-browse')[0]
+  check('browse is disabled without the uiWorkspace service', browse !== undefined && browse.props.disabled === true && String(browse.props.title).includes('不支持目录选择'), JSON.stringify({ disabled: browse?.props?.disabled, title: browse?.props?.title }))
+  byClass(tree, 'dsh-gv-root-input')[0].props.onChange({ target: { value: '/other-vault' } })
+  tree = await paint()
+  byClass(tree, 'dsh-gv-apply')[0].props.onClick()
+  await wait(40)
+  tree = await paint()
+  check('manual input still works without the picker', rootPosts().slice(-1)[0]?.body?.vaultRoot === '/other-vault' && tree?.props?.['data-root'] === '/other-vault', JSON.stringify({ posted: rootPosts().slice(-1)[0]?.body, root: tree?.props?.['data-root'] }))
+
+  // All three path sources coexist and each writes its own value.
+  picker = { mode: 'path', value: '/picked-vault', calls: 0 }
+  tree = await paint()
+  await openRootForm()
+  await clickBrowse()
+  check('browse and the vault list stay independent (browse)', rootPosts().slice(-1)[0]?.body?.vaultRoot === '/picked-vault')
+  await openRootForm()
+  byClass(tree, 'dsh-gv-vault')[0].props.onClick()
+  await wait(40)
+  tree = await paint()
+  check('browse and the vault list stay independent (registered vault)', rootPosts().slice(-1)[0]?.body?.vaultRoot === '/vault', JSON.stringify(rootPosts().slice(-1)[0]?.body))
+  await openRootForm()
+  byClass(tree, 'dsh-gv-workspace')[0].props.onClick()
+  await wait(40)
+  tree = await paint()
+  check('browse and use-workspace stay independent (session cwd)', rootPosts().slice(-1)[0]?.body?.vaultRoot === SESSION_CWD, JSON.stringify(rootPosts().slice(-1)[0]?.body))
+  // Restore the fixture root for the following sections.
+  await openRootForm()
+  byClass(tree, 'dsh-gv-root-input')[0].props.onChange({ target: { value: '/vault' } })
+  tree = await paint()
+  byClass(tree, 'dsh-gv-apply')[0].props.onClick()
+  await wait(40)
+  tree = await paint()
+  check('browse tests restore the fixture root', tree?.props?.['data-root'] === '/vault')
 
   /* ------------------------------------------------------------------ */
   /* GAP-1: every toggle persists; bursts coalesce; failures are silent  */
