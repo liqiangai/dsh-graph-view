@@ -1,0 +1,93 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>dsh-graph-view canvas backing store — fixed</title>
+<style>
+  html, body { margin: 0; background: #0b0d12; color: #d7dae0; font: 13px/1.5 "Segoe UI", system-ui, sans-serif; }
+  h1 { margin: 12px 16px 4px; font-size: 16px; }
+  p { margin: 0 16px 10px; color: #9aa0a6; }
+  /* Same geometry as the plugin: a flex host with a canvas pinned to the host box.
+     `outline` draws the frame without changing the measured content box. */
+  #host { position: relative; width: 900px; height: 560px; margin: 0 16px; background: #12151b; outline: 1px solid #2a2f3a; }
+  #cv { display: block; width: 100%; height: 100%; cursor: grab; }
+  #out { margin: 10px 16px; font-family: ui-monospace, Consolas, monospace; font-size: 12px; white-space: pre-wrap; }
+  .ok { color: #6fcf97; }
+  .bad { color: #eb5757; }
+</style>
+<h1>dsh-graph-view — canvas backing store (fixed path)</h1>
+<p>Loads the real <code>client.js</code>, sizes a real canvas with <code>__test.resizeBackingStore</code> (the helper the panel uses),
+draws a frame with the real <code>drawScene</code> at the viewport centre, then samples the device-pixel centre.</p>
+<div id="host"><canvas id="cv" role="img" aria-label="关系图谱画布"></canvas></div>
+<div id="out">pending</div>
+
+<script>
+  // The plugin self-registers through the DSH module loader; this page only supplies it.
+  window.__ModuleLoader__ = { load(entry) { window.__clientEntry = entry } }
+</script>
+<script src="../../client.js"></script>
+<script>
+  (function () {
+    const ReactStub = {
+      createElement: () => null,
+      Component: class Component { constructor(props) { this.props = props ?? {} } },
+      useCallback: (fn) => fn,
+      useEffect: () => {},
+      useMemo: (fn) => fn(),
+      useRef: (value) => ({ current: value }),
+      useState: (value) => [value, () => {}],
+    }
+    const lines = []
+    const report = (label, ok, detail) => {
+      lines.push(`${ok ? 'PASS' : 'FAIL'}  ${label}${detail ? `  ${detail}` : ''}`)
+      return ok
+    }
+    try {
+      const entry = window.__clientEntry
+      if (entry === null || entry === undefined) throw new Error('client.js did not register')
+      const client = entry.factory((name) => {
+        if (name !== 'react') throw new Error(`unexpected require(${name})`)
+        return ReactStub
+      })
+      const T = client.__test
+      const host = document.getElementById('host')
+      const canvas = document.getElementById('cv')
+      const dpr = T.devicePixelRatioOf()
+      const size = T.cssSizeOf(host)
+      const applied = T.resizeBackingStore(canvas, size, dpr)
+
+      report('container measured in CSS pixels', size !== null && Math.round(size.width) === 900 && Math.round(size.height) === 560, JSON.stringify(size))
+      report('bitmap = CSS box x DPR', canvas.width === Math.round(900 * dpr) && canvas.height === Math.round(560 * dpr), `${canvas.width}x${canvas.height} @dpr ${dpr}`)
+      report('CSS box pinned to the measured size', canvas.style.width === '900px' && canvas.style.height === '560px', `${canvas.style.width} / ${canvas.style.height}`)
+
+      const context = canvas.getContext('2d')
+      context.setTransform(dpr, 0, 0, dpr, 0, 0)
+      const nodes = [
+        { id: 'hub.md', title: 'hub', folder: '', tags: ['hub'], degree: 8, x: 450, y: 280, fade: 1, fadeTarget: 1, ghost: false },
+        { id: 'a.md', title: 'alpha', folder: 'notes', tags: [], degree: 4, x: 240, y: 160, fade: 1, fadeTarget: 1, ghost: false },
+        { id: 'b.md', title: 'Beta Note', folder: 'notes', tags: [], degree: 3, x: 660, y: 150, fade: 1, fadeTarget: 1, ghost: false },
+        { id: 'c.md', title: 'delta', folder: 'sub', tags: [], degree: 2, x: 250, y: 430, fade: 1, fadeTarget: 1, ghost: false },
+        { id: 'd.md', title: 'side', folder: 'sub', tags: [], degree: 2, x: 680, y: 420, fade: 1, fadeTarget: 1, ghost: false },
+      ]
+      const links = [
+        { s: 0, t: 1, kind: 'link' }, { s: 0, t: 2, kind: 'link' }, { s: 0, t: 3, kind: 'link' },
+        { s: 0, t: 4, kind: 'link' }, { s: 1, t: 2, kind: 'link' }, { s: 3, t: 4, kind: 'link' },
+      ]
+      T.drawScene(context, { nodes, links }, { zoom: 1, panX: 0, panY: 0 }, applied, { theme: T.readTheme(canvas), showArrows: true })
+
+      const centre = context.getImageData(Math.round(450 * dpr), Math.round(280 * dpr), 1, 1).data
+      report('viewport-centre node painted inside the bitmap', centre[3] > 0, `rgba(${centre.join(',')})`)
+
+      // A CSS-pixel coordinate only lands here when the bitmap covers the whole box.
+      const raw = context.getImageData(0, 0, canvas.width, canvas.height).data
+      let painted = 0
+      for (let index = 3; index < raw.length; index += 4) if (raw[index] > 0) painted += 1
+      report('painted pixels exist across the full bitmap', painted > 500, `${painted} device pixels`)
+
+      const failed = lines.filter((line) => line.startsWith('FAIL')).length
+      document.title = failed === 0 ? 'D3 PASS' : 'D3 FAIL'
+      document.getElementById('out').innerHTML = lines.map((line) => `<span class="${line.startsWith('PASS') ? 'ok' : 'bad'}">${line}</span>`).join('\n')
+    } catch (error) {
+      document.title = 'D3 FAIL'
+      document.getElementById('out').textContent = `FAIL  ${error && error.stack ? error.stack : error}`
+    }
+  })()
+</script>

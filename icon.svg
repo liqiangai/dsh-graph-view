@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Vault graph">
+  <defs>
+    <linearGradient id="gvPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3a67"/>
+      <stop offset="1" stop-color="#151b2e"/>
+    </linearGradient>
+    <linearGradient id="gvInk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9fd0ff"/>
+      <stop offset="1" stop-color="#6f8cff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#gvPlate)"/>
+  <g stroke="url(#gvInk)" stroke-width="2.2" stroke-linecap="round" opacity="0.85">
+    <path d="M21 24 32 19l11 6"/>
+    <path d="M21 24v14l11 7"/>
+    <path d="M43 25v13l-11 7"/>
+    <path d="M21 38h22" opacity="0.5"/>
+  </g>
+  <g fill="url(#gvInk)">
+    <circle cx="21" cy="24" r="4.6"/>
+    <circle cx="32" cy="19" r="3.4"/>
+    <circle cx="43" cy="25" r="4.2"/>
+    <circle cx="21" cy="38" r="3.2"/>
+    <circle cx="32" cy="45" r="4.8"/>
+    <circle cx="43" cy="38" r="3"/>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+{
+  "name": "dsh-graph-view",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "An Obsidian-style vault graph in the DSH Web right sidebar: scan a folder of Markdown notes, draw the [[wikilink]] graph, filter by tag, inspect links and preview notes.",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/graph.js",
+    "lib/routes.js",
+    "lib/settings.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "graph-view",
+    "obsidian",
+    "wikilinks",
+    "right-sidebar"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liqiangai/dsh-graph-view.git"
+  },
+  "homepage": "https://github.com/liqiangai/dsh-graph-view#readme",
+  "bugs": {
+    "url": "https://github.com/liqiangai/dsh-graph-view/issues"
+  }
+}

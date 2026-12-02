@@ -1,0 +1,1755 @@
+{
+  "root": "D:\\阿里云盘同步盘\\liqiang_obsidan",
+  "nodes": [
+    {
+      "id": "21天Vibe Coding/21天Vibe Coding实战打卡教程：从零打造AI海龟汤....md",
+      "title": "21天Vibe Coding实战打卡教程：从零打造AI海龟汤...",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "21天Vibe Coding/openclaw配置.md",
+      "title": "openclaw配置",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "21天Vibe Coding/第一阶段：基础认知（Day 1-3）.md",
+      "title": "第一阶段：基础认知（Day 1-3）",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "21天Vibe Coding/第三阶段：前端开发（Day 7-11）.md",
+      "title": "第三阶段：前端开发（Day 7-11）",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "21天Vibe Coding/第二阶段：需求与设计（Day 4-6）.md",
+      "title": "第二阶段：需求与设计（Day 4-6）",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "21天Vibe Coding/第五阶段：联调测试（Day 16-18）.md",
+      "title": "第五阶段：联调测试（Day 16-18）",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "21天Vibe Coding/第六阶段：部署上线（Day 19-21）.md",
+      "title": "第六阶段：部署上线（Day 19-21）",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "21天Vibe Coding/第四阶段：后端开发（Day 12-15）.md",
+      "title": "第四阶段：后端开发（Day 12-15）",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "21天Vibe Coding/课节 5 作业：CLAUDE.md（29 行）.md",
+      "title": "课节 5 作业：CLAUDE.md（29 行）",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "21天Vibe Coding/课节 5 作业：提交总结 — 灵动-AI 编程实战课.md",
+      "title": "课节 5 作业：提交总结 — 灵动-AI 编程实战课",
+      "folder": "21天Vibe Coding",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "Clippings/DeepSeek-2026-09-19-1357.md",
+      "title": "DeepSeek-2026-09-19-1357",
+      "folder": "Clippings",
+      "tags": [
+        "clippings"
+      ],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "IP课/01/IP测算表.md",
+      "title": "IP测算表",
+      "folder": "IP课/01",
+      "tags": [],
+      "degree": 1,
+      "out": 1,
+      "in": 0
+    },
+    {
+      "id": "IP课/01/README.md",
+      "title": "README",
+      "folder": "IP课/01",
+      "tags": [
+        "IP课",
+        "MOC",
+        "索引"
+      ],
+      "degree": 5,
+      "out": 5,
+      "in": 0
+    },
+    {
+      "id": "IP课/01/学浪销售额10万以上课程-全量数据.md",
+      "title": "学浪销售额10万以上课程-全量数据",
+      "folder": "IP课/01",
+      "tags": [
+        "TBC"
+      ],
+      "degree": 2,
+      "out": 1,
+      "in": 1
+    },
+    {
+      "id": "IP课/01/学浪销售额10万以上课程.md",
+      "title": "学浪销售额10万以上课程",
+      "folder": "IP课/01",
+      "tags": [],
+      "degree": 3,
+      "out": 2,
+      "in": 1
+    },
+    {
+      "id": "IP课/01/灵动AI一人公司实战营-01.md",
+      "title": "灵动AI一人公司实战营-01",
+      "folder": "IP课/01",
+      "tags": [],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/01/灵动AI一人公司实战营-IP课01_口播稿.md",
+      "title": "灵动AI一人公司实战营-IP课01_口播稿",
+      "folder": "IP课/01",
+      "tags": [],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/01/灵动AI一人公司实战营-IP课01_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课01_智能纪要",
+      "folder": "IP课/01",
+      "tags": [],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/01/灵动AI一人公司实战营-IP课01_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课01_课程笔记",
+      "folder": "IP课/01",
+      "tags": [
+        "IP课",
+        "课程笔记"
+      ],
+      "degree": 5,
+      "out": 3,
+      "in": 2
+    },
+    {
+      "id": "IP课/01/灵动AI一人公司实战营-IP课01_转写全文.md",
+      "title": "灵动AI一人公司实战营-IP课01_转写全文",
+      "folder": "IP课/01",
+      "tags": [],
+      "degree": 3,
+      "out": 0,
+      "in": 3
+    },
+    {
+      "id": "IP课/02/灵动AI一人公司实战营-IP课02_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课02_智能纪要",
+      "folder": "IP课/02",
+      "tags": [
+        "IP课",
+        "智能纪要"
+      ],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/02/灵动AI一人公司实战营-IP课02_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课02_课程笔记",
+      "folder": "IP课/02",
+      "tags": [
+        "IP课",
+        "课程笔记"
+      ],
+      "degree": 4,
+      "out": 3,
+      "in": 1
+    },
+    {
+      "id": "IP课/02/灵动AI一人公司实战营-IP课02_逐字稿.md",
+      "title": "灵动AI一人公司实战营-IP课02_逐字稿",
+      "folder": "IP课/02",
+      "tags": [
+        "IP课",
+        "逐字稿"
+      ],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/03/灵动AI一人公司实战营-IP课03_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课03_智能纪要",
+      "folder": "IP课/03",
+      "tags": [
+        "IP课",
+        "智能纪要"
+      ],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/03/灵动AI一人公司实战营-IP课03_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课03_课程笔记",
+      "folder": "IP课/03",
+      "tags": [
+        "IP课",
+        "关键词",
+        "课程笔记"
+      ],
+      "degree": 4,
+      "out": 3,
+      "in": 1
+    },
+    {
+      "id": "IP课/03/灵动AI一人公司实战营-IP课03_逐字稿.md",
+      "title": "灵动AI一人公司实战营-IP课03_逐字稿",
+      "folder": "IP课/03",
+      "tags": [
+        "IP课",
+        "逐字稿"
+      ],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/04/灵动AI一人公司实战营-IP课04_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课04_智能纪要",
+      "folder": "IP课/04",
+      "tags": [
+        "IP课",
+        "智能纪要"
+      ],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/04/灵动AI一人公司实战营-IP课04_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课04_课程笔记",
+      "folder": "IP课/04",
+      "tags": [
+        "IP课",
+        "课程笔记"
+      ],
+      "degree": 4,
+      "out": 3,
+      "in": 1
+    },
+    {
+      "id": "IP课/04/灵动AI一人公司实战营-IP课04_逐字稿.md",
+      "title": "灵动AI一人公司实战营-IP课04_逐字稿",
+      "folder": "IP课/04",
+      "tags": [
+        "IP课",
+        "逐字稿"
+      ],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/05/灵动AI一人公司实战营-IP课05_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课05_智能纪要",
+      "folder": "IP课/05",
+      "tags": [
+        "IP课",
+        "智能纪要"
+      ],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/05/灵动AI一人公司实战营-IP课05_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课05_课程笔记",
+      "folder": "IP课/05",
+      "tags": [
+        "IP课",
+        "课程笔记"
+      ],
+      "degree": 4,
+      "out": 3,
+      "in": 1
+    },
+    {
+      "id": "IP课/05/灵动AI一人公司实战营-IP课05_逐字稿.md",
+      "title": "灵动AI一人公司实战营-IP课05_逐字稿",
+      "folder": "IP课/05",
+      "tags": [
+        "IP课",
+        "逐字稿"
+      ],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/06/灵动AI一人公司实战营-IP课06_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课06_智能纪要",
+      "folder": "IP课/06",
+      "tags": [
+        "IP课",
+        "智能纪要"
+      ],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/06/灵动AI一人公司实战营-IP课06_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课06_课程笔记",
+      "folder": "IP课/06",
+      "tags": [
+        "IP课",
+        "课程笔记"
+      ],
+      "degree": 4,
+      "out": 3,
+      "in": 1
+    },
+    {
+      "id": "IP课/06/灵动AI一人公司实战营-IP课06_逐字稿.md",
+      "title": "灵动AI一人公司实战营-IP课06_逐字稿",
+      "folder": "IP课/06",
+      "tags": [
+        "IP课",
+        "逐字稿"
+      ],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/07/灵动AI一人公司实战营-IP课07_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课07_智能纪要",
+      "folder": "IP课/07",
+      "tags": [
+        "IP课",
+        "智能纪要"
+      ],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/07/灵动AI一人公司实战营-IP课07_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课07_课程笔记",
+      "folder": "IP课/07",
+      "tags": [
+        "IP课",
+        "课程笔记"
+      ],
+      "degree": 4,
+      "out": 3,
+      "in": 1
+    },
+    {
+      "id": "IP课/07/灵动AI一人公司实战营-IP课07_逐字稿.md",
+      "title": "灵动AI一人公司实战营-IP课07_逐字稿",
+      "folder": "IP课/07",
+      "tags": [
+        "IP课",
+        "逐字稿"
+      ],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/08/灵动AI一人公司实战营-IP课08_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课08_智能纪要",
+      "folder": "IP课/08",
+      "tags": [
+        "IP课",
+        "智能纪要"
+      ],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/08/灵动AI一人公司实战营-IP课08_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课08_课程笔记",
+      "folder": "IP课/08",
+      "tags": [
+        "IP课",
+        "课程笔记"
+      ],
+      "degree": 4,
+      "out": 3,
+      "in": 1
+    },
+    {
+      "id": "IP课/08/灵动AI一人公司实战营-IP课08_逐字稿.md",
+      "title": "灵动AI一人公司实战营-IP课08_逐字稿",
+      "folder": "IP课/08",
+      "tags": [
+        "IP课",
+        "逐字稿"
+      ],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/09/灵动AI一人公司实战营-IP课09_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课09_智能纪要",
+      "folder": "IP课/09",
+      "tags": [
+        "IP课",
+        "智能纪要"
+      ],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/09/灵动AI一人公司实战营-IP课09_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课09_课程笔记",
+      "folder": "IP课/09",
+      "tags": [
+        "IP课",
+        "课程笔记"
+      ],
+      "degree": 4,
+      "out": 3,
+      "in": 1
+    },
+    {
+      "id": "IP课/09/灵动AI一人公司实战营-IP课09_逐字稿.md",
+      "title": "灵动AI一人公司实战营-IP课09_逐字稿",
+      "folder": "IP课/09",
+      "tags": [
+        "IP课",
+        "逐字稿"
+      ],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/10/灵动AI一人公司实战营-IP课10_智能纪要.md",
+      "title": "灵动AI一人公司实战营-IP课10_智能纪要",
+      "folder": "IP课/10",
+      "tags": [
+        "IP课",
+        "智能纪要"
+      ],
+      "degree": 1,
+      "out": 0,
+      "in": 1
+    },
+    {
+      "id": "IP课/10/灵动AI一人公司实战营-IP课10_课程笔记.md",
+      "title": "灵动AI一人公司实战营-IP课10_课程笔记",
+      "folder": "IP课/10",
+      "tags": [
+        "IP课",
+        "课程笔记"
+      ],
+      "degree": 4,
+      "out": 3,
+      "in": 1
+    },
+    {
+      "id": "IP课/10/灵动AI一人公司实战营-IP课10_逐字稿.md",
+      "title": "灵动AI一人公司实战营-IP课10_逐字稿",
+      "folder": "IP课/10",
+      "tags": [
+        "IP课",
+        "逐字稿"
+      ],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "IP课/IP课中资料.md",
+      "title": "IP课中资料",
+      "folder": "IP课",
+      "tags": [
+        "IP课",
+        "MOC",
+        "索引"
+      ],
+      "degree": 31,
+      "out": 20,
+      "in": 11
+    },
+    {
+      "id": "claude-sessions/2026-09-05 dsh web 启动问题排查记录.md",
+      "title": "2026-09-05 dsh web 启动问题排查记录",
+      "folder": "claude-sessions",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "title": "第七天作业：角色一致性练习",
+      "folder": "【AI影视创作】/AI影视作业",
+      "tags": [],
+      "degree": 3,
+      "out": 3,
+      "in": 0
+    },
+    {
+      "id": "【AI影视创作】/AI影视作业/第三天作业：CRAFT提示工程实战.md",
+      "title": "第三天作业：CRAFT提示工程实战",
+      "folder": "【AI影视创作】/AI影视作业",
+      "tags": [],
+      "degree": 5,
+      "out": 3,
+      "in": 2
+    },
+    {
+      "id": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-30秒小红书剧本《八个鸡蛋》.md",
+      "title": "第三天作业：分步细化法-30秒小红书剧本《八个鸡蛋》",
+      "folder": "【AI影视创作】/AI影视作业",
+      "tags": [],
+      "degree": 6,
+      "out": 5,
+      "in": 1
+    },
+    {
+      "id": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-3分钟剧本《到！》.md",
+      "title": "第三天作业：分步细化法-3分钟剧本《到！》",
+      "folder": "【AI影视创作】/AI影视作业",
+      "tags": [],
+      "degree": 5,
+      "out": 2,
+      "in": 3
+    },
+    {
+      "id": "【AI影视创作】/AI影视作业/第三天作业：小红书可发布30秒剧本（CRAFT重写版）.md",
+      "title": "第三天作业：小红书可发布30秒剧本（CRAFT重写版）",
+      "folder": "【AI影视创作】/AI影视作业",
+      "tags": [],
+      "degree": 6,
+      "out": 5,
+      "in": 1
+    },
+    {
+      "id": "【AI影视创作】/AI影视作业/第二天作业：AI剧本创作实战.md",
+      "title": "第二天作业：AI剧本创作实战",
+      "folder": "【AI影视创作】/AI影视作业",
+      "tags": [],
+      "degree": 2,
+      "out": 0,
+      "in": 2
+    },
+    {
+      "id": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "title": "第四天作业：AI图像生成实战",
+      "folder": "【AI影视创作】/AI影视作业",
+      "tags": [],
+      "degree": 5,
+      "out": 4,
+      "in": 1
+    },
+    {
+      "id": "【AI影视创作】/【AI影视创作】从“观众”到“导演”的进阶之路.md",
+      "title": "【AI影视创作】从“观众”到“导演”的进阶之路",
+      "folder": "【AI影视创作】",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "title": "00 - 报名须知与核心认知",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 17,
+      "out": 15,
+      "in": 2
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 01 - 快速了解2026年AI影视制作生态.md",
+      "title": "Day 01 - 快速了解2026年AI影视制作生态",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 4,
+      "out": 2,
+      "in": 2
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 02 - 主流语言模型实战.md",
+      "title": "Day 02 - 主流语言模型实战",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 5,
+      "out": 2,
+      "in": 3
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "title": "Day 03 - 提示工程与创作优化",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 9,
+      "out": 2,
+      "in": 7
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 04 - 图像生成.md",
+      "title": "Day 04 - 图像生成",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 8,
+      "out": 2,
+      "in": 6
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 05 - 参考图反向工程.md",
+      "title": "Day 05 - 参考图反向工程",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 6,
+      "out": 2,
+      "in": 4
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 06 - 高级创作技巧.md",
+      "title": "Day 06 - 高级创作技巧",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 5,
+      "out": 2,
+      "in": 3
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 07 - 个性化创作方法.md",
+      "title": "Day 07 - 个性化创作方法",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 6,
+      "out": 2,
+      "in": 4
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 08 - 开源工具Stable Diffusion.md",
+      "title": "Day 08 - 开源工具Stable Diffusion",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 6,
+      "out": 2,
+      "in": 4
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 09-10 - 视频生成.md",
+      "title": "Day 09-10 - 视频生成",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 5,
+      "out": 2,
+      "in": 3
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 11 - 视频画质提升实战Topaz.md",
+      "title": "Day 11 - 视频画质提升实战Topaz",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 5,
+      "out": 2,
+      "in": 3
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 12 - AI音乐生成Suno.md",
+      "title": "Day 12 - AI音乐生成Suno",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 5,
+      "out": 2,
+      "in": 3
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 13 - AI配音技术ElevenLabs.md",
+      "title": "Day 13 - AI配音技术ElevenLabs",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 5,
+      "out": 2,
+      "in": 3
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 14 - 视频剪辑平台介绍剪映.md",
+      "title": "Day 14 - 视频剪辑平台介绍剪映",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 5,
+      "out": 2,
+      "in": 3
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 15 - AI视频发布平台.md",
+      "title": "Day 15 - AI视频发布平台",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 7,
+      "out": 2,
+      "in": 5
+    },
+    {
+      "id": "【AI影视创作】/每日任务/Day 16 - 恭喜通关.md",
+      "title": "Day 16 - 恭喜通关",
+      "folder": "【AI影视创作】/每日任务",
+      "tags": [
+        "AI影视创作",
+        "实战营"
+      ],
+      "degree": 4,
+      "out": 2,
+      "in": 2
+    },
+    {
+      "id": "公司服务器相关/治通服务器.md",
+      "title": "治通服务器",
+      "folder": "公司服务器相关",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/AIGC视频低成本方案_本机适配.md",
+      "title": "AIGC视频低成本方案_本机适配",
+      "folder": "小红书平台",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/output/分镜提示词表.md",
+      "title": "分镜提示词表",
+      "folder": "小红书平台/output",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/output/剪辑合成指南.md",
+      "title": "剪辑合成指南",
+      "folder": "小红书平台/output",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/事实核查_十三岁那一针.md",
+      "title": "事实核查_十三岁那一针",
+      "folder": "小红书平台",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/平陆运河30秒剧本_女操作员版.md",
+      "title": "平陆运河30秒剧本_女操作员版",
+      "folder": "小红书平台",
+      "tags": [
+        "中国方案",
+        "大国工程",
+        "她力量",
+        "平陆运河",
+        "广西",
+        "纪实影像",
+        "西部陆海新通道",
+        "通江达海"
+      ],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/平陆运河30秒短片剧本.md",
+      "title": "平陆运河30秒短片剧本",
+      "folder": "小红书平台",
+      "tags": [
+        "中国方案",
+        "大国工程",
+        "平陆运河",
+        "新华社",
+        "纪实影像",
+        "西部陆海新通道",
+        "通江达海"
+      ],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/脚本_十三岁那一针_30秒快剪版.md",
+      "title": "脚本_十三岁那一针_30秒快剪版",
+      "folder": "小红书平台",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/脚本_十三岁那一针_60秒_豆包即梦版.md",
+      "title": "脚本_十三岁那一针_60秒_豆包即梦版",
+      "folder": "小红书平台",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/购房贴息_30秒脚本_豆包即梦版.md",
+      "title": "购房贴息_30秒脚本_豆包即梦版",
+      "folder": "小红书平台",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/购房贴息_封面图提示词_涨粉版.md",
+      "title": "购房贴息_封面图提示词_涨粉版",
+      "folder": "小红书平台",
+      "tags": [
+        "4A4A4A",
+        "E8342A",
+        "FF6B35"
+      ],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/购房贴息_故事线草案_20261007.md",
+      "title": "购房贴息_故事线草案_20261007",
+      "folder": "小红书平台",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/选题打分_近期热点_20261007.md",
+      "title": "选题打分_近期热点_20261007",
+      "folder": "小红书平台",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    },
+    {
+      "id": "小红书平台/选题报告_小红书女性向_20261007.md",
+      "title": "选题报告_小红书女性向_20261007",
+      "folder": "小红书平台",
+      "tags": [],
+      "degree": 0,
+      "out": 0,
+      "in": 0
+    }
+  ],
+  "links": [
+    {
+      "source": "IP课/01/IP测算表.md",
+      "target": "IP课/01/灵动AI一人公司实战营-01.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/README.md",
+      "target": "IP课/01/灵动AI一人公司实战营-IP课01_口播稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/README.md",
+      "target": "IP课/01/灵动AI一人公司实战营-IP课01_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/README.md",
+      "target": "IP课/01/灵动AI一人公司实战营-IP课01_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/README.md",
+      "target": "IP课/01/灵动AI一人公司实战营-IP课01_转写全文.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/README.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/学浪销售额10万以上课程-全量数据.md",
+      "target": "IP课/01/学浪销售额10万以上课程.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/学浪销售额10万以上课程.md",
+      "target": "IP课/01/学浪销售额10万以上课程-全量数据.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/学浪销售额10万以上课程.md",
+      "target": "IP课/01/灵动AI一人公司实战营-01.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/灵动AI一人公司实战营-IP课01_课程笔记.md",
+      "target": "IP课/01/灵动AI一人公司实战营-IP课01_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/灵动AI一人公司实战营-IP课01_课程笔记.md",
+      "target": "IP课/01/灵动AI一人公司实战营-IP课01_转写全文.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/01/灵动AI一人公司实战营-IP课01_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/02/灵动AI一人公司实战营-IP课02_课程笔记.md",
+      "target": "IP课/02/灵动AI一人公司实战营-IP课02_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/02/灵动AI一人公司实战营-IP课02_课程笔记.md",
+      "target": "IP课/02/灵动AI一人公司实战营-IP课02_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/02/灵动AI一人公司实战营-IP课02_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/03/灵动AI一人公司实战营-IP课03_课程笔记.md",
+      "target": "IP课/03/灵动AI一人公司实战营-IP课03_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/03/灵动AI一人公司实战营-IP课03_课程笔记.md",
+      "target": "IP课/03/灵动AI一人公司实战营-IP课03_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/03/灵动AI一人公司实战营-IP课03_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/04/灵动AI一人公司实战营-IP课04_课程笔记.md",
+      "target": "IP课/04/灵动AI一人公司实战营-IP课04_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/04/灵动AI一人公司实战营-IP课04_课程笔记.md",
+      "target": "IP课/04/灵动AI一人公司实战营-IP课04_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/04/灵动AI一人公司实战营-IP课04_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/05/灵动AI一人公司实战营-IP课05_课程笔记.md",
+      "target": "IP课/05/灵动AI一人公司实战营-IP课05_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/05/灵动AI一人公司实战营-IP课05_课程笔记.md",
+      "target": "IP课/05/灵动AI一人公司实战营-IP课05_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/05/灵动AI一人公司实战营-IP课05_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/06/灵动AI一人公司实战营-IP课06_课程笔记.md",
+      "target": "IP课/06/灵动AI一人公司实战营-IP课06_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/06/灵动AI一人公司实战营-IP课06_课程笔记.md",
+      "target": "IP课/06/灵动AI一人公司实战营-IP课06_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/06/灵动AI一人公司实战营-IP课06_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/07/灵动AI一人公司实战营-IP课07_课程笔记.md",
+      "target": "IP课/07/灵动AI一人公司实战营-IP课07_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/07/灵动AI一人公司实战营-IP课07_课程笔记.md",
+      "target": "IP课/07/灵动AI一人公司实战营-IP课07_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/07/灵动AI一人公司实战营-IP课07_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/08/灵动AI一人公司实战营-IP课08_课程笔记.md",
+      "target": "IP课/08/灵动AI一人公司实战营-IP课08_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/08/灵动AI一人公司实战营-IP课08_课程笔记.md",
+      "target": "IP课/08/灵动AI一人公司实战营-IP课08_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/08/灵动AI一人公司实战营-IP课08_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/09/灵动AI一人公司实战营-IP课09_课程笔记.md",
+      "target": "IP课/09/灵动AI一人公司实战营-IP课09_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/09/灵动AI一人公司实战营-IP课09_课程笔记.md",
+      "target": "IP课/09/灵动AI一人公司实战营-IP课09_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/09/灵动AI一人公司实战营-IP课09_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/10/灵动AI一人公司实战营-IP课10_课程笔记.md",
+      "target": "IP课/10/灵动AI一人公司实战营-IP课10_智能纪要.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/10/灵动AI一人公司实战营-IP课10_课程笔记.md",
+      "target": "IP课/10/灵动AI一人公司实战营-IP课10_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/10/灵动AI一人公司实战营-IP课10_课程笔记.md",
+      "target": "IP课/IP课中资料.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/01/灵动AI一人公司实战营-IP课01_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/01/灵动AI一人公司实战营-IP课01_转写全文.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/02/灵动AI一人公司实战营-IP课02_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/02/灵动AI一人公司实战营-IP课02_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/03/灵动AI一人公司实战营-IP课03_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/03/灵动AI一人公司实战营-IP课03_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/04/灵动AI一人公司实战营-IP课04_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/04/灵动AI一人公司实战营-IP课04_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/05/灵动AI一人公司实战营-IP课05_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/05/灵动AI一人公司实战营-IP课05_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/06/灵动AI一人公司实战营-IP课06_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/06/灵动AI一人公司实战营-IP课06_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/07/灵动AI一人公司实战营-IP课07_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/07/灵动AI一人公司实战营-IP课07_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/08/灵动AI一人公司实战营-IP课08_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/08/灵动AI一人公司实战营-IP课08_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/09/灵动AI一人公司实战营-IP课09_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/09/灵动AI一人公司实战营-IP课09_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/10/灵动AI一人公司实战营-IP课10_课程笔记.md",
+      "kind": "link"
+    },
+    {
+      "source": "IP课/IP课中资料.md",
+      "target": "IP课/10/灵动AI一人公司实战营-IP课10_逐字稿.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "【AI影视创作】/每日任务/Day 07 - 个性化创作方法.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "【AI影视创作】/每日任务/Day 08 - 开源工具Stable Diffusion.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：CRAFT提示工程实战.md",
+      "target": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-3分钟剧本《到！》.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：CRAFT提示工程实战.md",
+      "target": "【AI影视创作】/AI影视作业/第二天作业：AI剧本创作实战.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：CRAFT提示工程实战.md",
+      "target": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-30秒小红书剧本《八个鸡蛋》.md",
+      "target": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-3分钟剧本《到！》.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-30秒小红书剧本《八个鸡蛋》.md",
+      "target": "【AI影视创作】/AI影视作业/第三天作业：小红书可发布30秒剧本（CRAFT重写版）.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-30秒小红书剧本《八个鸡蛋》.md",
+      "target": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-30秒小红书剧本《八个鸡蛋》.md",
+      "target": "【AI影视创作】/每日任务/Day 04 - 图像生成.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-30秒小红书剧本《八个鸡蛋》.md",
+      "target": "【AI影视创作】/每日任务/Day 15 - AI视频发布平台.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-3分钟剧本《到！》.md",
+      "target": "【AI影视创作】/AI影视作业/第三天作业：CRAFT提示工程实战.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-3分钟剧本《到！》.md",
+      "target": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：小红书可发布30秒剧本（CRAFT重写版）.md",
+      "target": "【AI影视创作】/AI影视作业/第三天作业：CRAFT提示工程实战.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：小红书可发布30秒剧本（CRAFT重写版）.md",
+      "target": "【AI影视创作】/AI影视作业/第二天作业：AI剧本创作实战.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：小红书可发布30秒剧本（CRAFT重写版）.md",
+      "target": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：小红书可发布30秒剧本（CRAFT重写版）.md",
+      "target": "【AI影视创作】/每日任务/Day 04 - 图像生成.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第三天作业：小红书可发布30秒剧本（CRAFT重写版）.md",
+      "target": "【AI影视创作】/每日任务/Day 15 - AI视频发布平台.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-30秒小红书剧本《八个鸡蛋》.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "【AI影视创作】/AI影视作业/第三天作业：分步细化法-3分钟剧本《到！》.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "【AI影视创作】/每日任务/Day 04 - 图像生成.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "【AI影视创作】/每日任务/Day 05 - 参考图反向工程.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 01 - 快速了解2026年AI影视制作生态.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 02 - 主流语言模型实战.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 04 - 图像生成.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 05 - 参考图反向工程.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 06 - 高级创作技巧.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 07 - 个性化创作方法.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 08 - 开源工具Stable Diffusion.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 09-10 - 视频生成.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 11 - 视频画质提升实战Topaz.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 12 - AI音乐生成Suno.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 13 - AI配音技术ElevenLabs.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 14 - 视频剪辑平台介绍剪映.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 15 - AI视频发布平台.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "target": "【AI影视创作】/每日任务/Day 16 - 恭喜通关.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 01 - 快速了解2026年AI影视制作生态.md",
+      "target": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 01 - 快速了解2026年AI影视制作生态.md",
+      "target": "【AI影视创作】/每日任务/Day 02 - 主流语言模型实战.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 02 - 主流语言模型实战.md",
+      "target": "【AI影视创作】/每日任务/Day 01 - 快速了解2026年AI影视制作生态.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 02 - 主流语言模型实战.md",
+      "target": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "target": "【AI影视创作】/每日任务/Day 02 - 主流语言模型实战.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "target": "【AI影视创作】/每日任务/Day 04 - 图像生成.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 04 - 图像生成.md",
+      "target": "【AI影视创作】/每日任务/Day 03 - 提示工程与创作优化.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 04 - 图像生成.md",
+      "target": "【AI影视创作】/每日任务/Day 05 - 参考图反向工程.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 05 - 参考图反向工程.md",
+      "target": "【AI影视创作】/每日任务/Day 04 - 图像生成.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 05 - 参考图反向工程.md",
+      "target": "【AI影视创作】/每日任务/Day 06 - 高级创作技巧.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 06 - 高级创作技巧.md",
+      "target": "【AI影视创作】/每日任务/Day 05 - 参考图反向工程.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 06 - 高级创作技巧.md",
+      "target": "【AI影视创作】/每日任务/Day 07 - 个性化创作方法.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 07 - 个性化创作方法.md",
+      "target": "【AI影视创作】/每日任务/Day 06 - 高级创作技巧.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 07 - 个性化创作方法.md",
+      "target": "【AI影视创作】/每日任务/Day 08 - 开源工具Stable Diffusion.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 08 - 开源工具Stable Diffusion.md",
+      "target": "【AI影视创作】/每日任务/Day 07 - 个性化创作方法.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 08 - 开源工具Stable Diffusion.md",
+      "target": "【AI影视创作】/每日任务/Day 09-10 - 视频生成.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 09-10 - 视频生成.md",
+      "target": "【AI影视创作】/每日任务/Day 08 - 开源工具Stable Diffusion.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 09-10 - 视频生成.md",
+      "target": "【AI影视创作】/每日任务/Day 11 - 视频画质提升实战Topaz.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 11 - 视频画质提升实战Topaz.md",
+      "target": "【AI影视创作】/每日任务/Day 09-10 - 视频生成.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 11 - 视频画质提升实战Topaz.md",
+      "target": "【AI影视创作】/每日任务/Day 12 - AI音乐生成Suno.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 12 - AI音乐生成Suno.md",
+      "target": "【AI影视创作】/每日任务/Day 11 - 视频画质提升实战Topaz.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 12 - AI音乐生成Suno.md",
+      "target": "【AI影视创作】/每日任务/Day 13 - AI配音技术ElevenLabs.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 13 - AI配音技术ElevenLabs.md",
+      "target": "【AI影视创作】/每日任务/Day 12 - AI音乐生成Suno.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 13 - AI配音技术ElevenLabs.md",
+      "target": "【AI影视创作】/每日任务/Day 14 - 视频剪辑平台介绍剪映.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 14 - 视频剪辑平台介绍剪映.md",
+      "target": "【AI影视创作】/每日任务/Day 13 - AI配音技术ElevenLabs.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 14 - 视频剪辑平台介绍剪映.md",
+      "target": "【AI影视创作】/每日任务/Day 15 - AI视频发布平台.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 15 - AI视频发布平台.md",
+      "target": "【AI影视创作】/每日任务/Day 14 - 视频剪辑平台介绍剪映.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 15 - AI视频发布平台.md",
+      "target": "【AI影视创作】/每日任务/Day 16 - 恭喜通关.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 16 - 恭喜通关.md",
+      "target": "【AI影视创作】/每日任务/00 - 报名须知与核心认知.md",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/每日任务/Day 16 - 恭喜通关.md",
+      "target": "【AI影视创作】/每日任务/Day 15 - AI视频发布平台.md",
+      "kind": "link"
+    }
+  ],
+  "unresolved": [
+    {
+      "source": "Clippings/DeepSeek-2026-09-19-1357.md",
+      "target": "Pasted image 20260919135814.png",
+      "kind": "embed"
+    },
+    {
+      "source": "IP课/01/README.md",
+      "target": "灵动AI一人公司实战营-IP课01_口播音频.mp3",
+      "kind": "link"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "ref_01_front_004.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "ref_02_threequarter_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "ref_03_profile_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "ref_04_smile_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "ref_05_lookback_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "ref_06_fullbody_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "ref_07_night_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "ref_08_goldenhour_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "ref_09_sidelight_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_01_cafe_v2_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_02_subway_v2_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_03_rain_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_04_rooftop_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_05_streetlight_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_06_metro_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_07_foodstall_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_08_running_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_09_indoor_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第七天作业：角色一致性练习.md",
+      "target": "scene_10_rainrun_v2_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot01_junxun_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot02b_bandeng_clean_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot03_A_raw_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot03_B_opt_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot03_C_refined_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot03_D_v2_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot04_duilie_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot14_bands_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot16_D_v2_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot19_D_v2_001.jpg",
+      "kind": "embed"
+    },
+    {
+      "source": "【AI影视创作】/AI影视作业/第四天作业：AI图像生成实战.md",
+      "target": "shot19_shanding_001.jpg",
+      "kind": "embed"
+    }
+  ],
+  "stats": {
+    "notes": 87,
+    "links": 126,
+    "tags": 23,
+    "files": 87
+  },
+  "truncated": false
+}

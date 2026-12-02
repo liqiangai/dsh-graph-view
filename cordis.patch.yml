@@ -1,0 +1,6 @@
+# Obsidian-style vault graph for the DSH Web right sidebar.
+# One row activates both halves: the Host graph API (same-origin /plugins/dsh-graph-view/*)
+# and the package's dsh.client Web half, which registers a "graph-view" right-sidebar tab.
+- insert:
+    - id: dsh-graph-view
+      name: 'dsh-graph-view'
